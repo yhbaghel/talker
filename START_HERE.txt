@@ -1,0 +1,27 @@
+DOST CHAT — SETUP
+=================
+
+Your private room code:
+f596342cefed924f09c838bac2c06cec
+
+1. Extract the complete ZIP. Keep this file and the server source secret.
+2. Install Node.js on your computer if needed: https://nodejs.org/
+3. Open a terminal in the extracted project folder (the one with netlify.toml).
+4. Run: npx netlify-cli deploy --prod
+   Sign into Netlify when prompted, then create or select your site.
+   Accept the config's public folder and netlify/functions folder.
+   Alternatively connect this folder as a PRIVATE Git repository in Netlify.
+   Do not publish just index.html: sending and alerts need the server function.
+5. Open the deployed HTTPS URL, paste the room code above and enter your name.
+6. Click Link copy and send the WHOLE link to your friend. The link includes #roomcode.
+   Your friend only needs to enter a name.
+7. For phone alerts, install ntfy, select ntfy.sh, then subscribe to the topic
+   shown in Alert topic. Share that topic only with your friend.
+8. Both can exchange messages in the room. An arrival notification is sent when
+   either person opens the chat and joins. Free relay/service limits apply.
+
+Privacy: The link is a bearer secret, not a password-protected account.
+Messages and alerts are relayed through public ntfy.sh topics and are not E2E
+encrypted. Anyone with the code/topic can read or spoof messages. Don't share
+passwords, OTPs, or sensitive information. History only lasts as long as ntfy
+retains it. The connected dot means connected to the relay, not friend online.
